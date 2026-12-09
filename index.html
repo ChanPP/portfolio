@@ -60,6 +60,9 @@
   @media (max-width: 639px) { .card .shot { height: 280px; } .g2 .group > .fill { min-height: 320px; } #save .frame--fill { min-height: 420px; } #pair .card .shot { height: 330px; } }
   .save-pair { display: grid; gap: var(--card-gap); }
   .save-pair .shot { height: 150px; }
+  .when { margin-top: 10px; font-size: .875rem; color: var(--p-muted); }
+  .tiny h3 { font-size: 1rem; }
+  .log li { margin: 6px 0; color: var(--p-muted); } .log b { color: var(--p-ink); font-weight: 500; margin-right: 8px; }
   .pair-stack { display: grid; gap: var(--card-gap); grid-template-rows: 1fr 1fr; }
   @media print {
     :root { --p-bg: #fff; --p-surface: #f3f5f8; --p-ink: #111722; --p-muted: #4b5262; --p-action: #1f5fa8; --p-action-ink: #fff; }
@@ -88,6 +91,10 @@
       <div class="nav__item"><a class="nav__link" href="#title">점검</a></div>
       <div class="nav__item"><a class="nav__link" href="#pair">짝짓기</a></div>
       <div class="nav__item"><a class="nav__link" href="#journal">기록</a></div>
+      <div class="nav__item"><a class="nav__link" href="#lab">접수</a></div>
+      <div class="nav__item"><a class="nav__link" href="#fill">성적서</a></div>
+      <div class="nav__item"><a class="nav__link" href="#mold">현장</a></div>
+      <div class="nav__item"><a class="nav__link" href="#log">업데이트</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="#edge">새 기능 보기</a>
@@ -120,6 +127,7 @@
         <div class="section-head">
           <h2 id="edge-h">측정이 끝나면 엣지 점을 스스로 찍습니다. <span class="muted">커브 저장과 기록 시트까지.</span></h2>
           <p>측정 끝에 커브 분석 프로그램이 켜지면 숨긴 창에서 스캔 네 개를 받아, 면에서 10° 이상 꺾이는 구간의 양 끝 스캔 점을 고르고 엣지마다 X · Y 를 계산합니다. 작업자가 표제란 '적용'을 누르면 프로그램 · 엑셀 저장 뒤 같은 이름으로 커브를 저장하고 창을 닫습니다. 10~11월 커브 328개 가운데 327개가 손으로 찍은 값과 0.1 µm 안에서 같았습니다.</p>
+          <p class="when">만든 날 2026-11-12 · 마지막 고침 2026-12-09</p>
         </div>
         <div class="frame frame--photo shot shot--contain fill">
           <img class="frame__img" src="img/edge_scan.png" srcset="img/edge_scan_800.png 800w, img/edge_scan.png 2400w" sizes="(max-width: 639px) 100vw, 1280px" alt="엣지 1~4 스캔 커브 위에 자동으로 고른 두 점과 그 사이 선분" loading="lazy">
@@ -147,6 +155,7 @@
           <div class="section-head">
             <h2 id="save-h">'적용' 한 번으로 저장까지 끝납니다. <span class="muted">검사도 같이.</span></h2>
             <p>제목 검사 → 측정 프로그램 저장 → 엑셀 성적서 저장(체크하면 PDF 도)이 차례로 돌고, 저장 중에는 입력을 잠가 결과를 초록 · 빨강 창으로 알립니다. 프로그램 원본에 실수로 저장하는 것과 손으로 따로 저장하는 것을 막고, 두 종류 측정 프로그램 모두 같은 방식입니다.</p>
+            <p class="when">만든 날 2026-10-27 · 마지막 고침 2026-11-28</p>
           </div>
           <div class="save-pair">
             <div class="frame frame--photo shot shot--center"><img class="frame__img" src="img/save_ing.png" alt="저장 중 창" loading="lazy"></div>
@@ -171,6 +180,7 @@
       <div class="section-head span-5">
         <h2 id="title-h">성적서 제목 실수를 찾아 업무일지에 띄웁니다.</h2>
         <p>저장된 제목의 라인 · LOT · 날짜를 규칙과 지난 측정 통계로 검사해 틀린 곳을 업무일지 '확인 · 수정' 표에 올립니다. 사람이 '고침' 또는 '맞음'을 누르면 끝납니다.</p>
+        <p class="when">만든 날 2026-10-25 · 마지막 고침 2026-11-18</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/title_check.png" srcset="img/title_check_800.png 800w, img/title_check.png 2128w" sizes="(max-width: 639px) 100vw, 1280px" alt="업무일지 확인 · 수정 표: 제목 검사가 찾은 날짜 실수와 고침 · 맞음 단추" loading="lazy"></div>
       </div>
@@ -183,6 +193,7 @@
         <div class="section-head">
           <h2 id="pair-h">형상 · 조도 측정값을 도면 치수와 1대1로 짝짓습니다.</h2>
           <p>형상 PDF 숫자를 읽어 도면 섹션 치수와 짝짓고 공차로 OK · NG 를 냅니다. 자동으로 못 정한 값은 '도면에서 고르기'로 도면 위 치수를 눌러 정하고, 고른 짝은 다음 측정부터 기억합니다.</p>
+          <p class="when">만든 날 2026-11-04 · 마지막 고침 2026-11-28</p>
         </div>
         <div class="frame frame--photo shot shot--contain fill"><img class="frame__img" src="img/shape_pick.png" srcset="img/shape_pick_800.png 800w, img/shape_pick.png 1878w" sizes="(max-width: 639px) 100vw, 1280px" alt="형상 보기의 도면에서 고르기: 측정 목록, 측정 PDF, 도면 치수를 눌러 짝 고르기 (치수 가림)" loading="lazy"></div>
       </div>
@@ -206,6 +217,7 @@
       <div class="section-head">
         <h2 id="points-h">평면을 고르면 측정점과 편차가 3D 위에 보입니다.</h2>
         <p>성적서의 평면 항목을 고르면 측정점 위치를 3D 모델 위에 찍고, 맞춘 평면 편차(위)와 데이텀 좌표계 공칭면으로부터의 거리(아래)를 점마다 색으로 보입니다.</p>
+        <p class="when">만든 날 2026-11-04</p>
       </div>
       <div class="pair-stack fill">
         <div class="frame frame--photo shot shot--contain"><img class="frame__img" src="img/points_flat.png" srcset="img/points_flat_800.png 800w, img/points_flat.png 2052w" sizes="(max-width: 639px) 100vw, 1280px" alt="3D 점정보 평면도: 2B 면 22점의 맞춘 평면 편차" loading="lazy"></div>
@@ -219,18 +231,127 @@
       <div class="section-head">
         <h2 id="journal-h">근무별 업무일지가 저절로 채워집니다.</h2>
         <p>측정 프로그램 이벤트로 시작 · 끝을 바로 받아 주간 · 야간 업무일지를 채우고, 생산변경점 항목에서 그 변경점의 3차원 · 형상 · 조도 결과를 바로 엽니다.</p>
+        <p class="when">만든 날 2026-10-30 · 마지막 고침 2026-11-19</p>
       </div>
       <div class="frame frame--photo shot fill"><img class="frame__img" src="img/journal.jpg" srcset="img/journal_800.jpg 800w, img/journal.jpg 2560w" sizes="(max-width: 639px) 100vw, 1280px" alt="측정실 업무일지 화면" loading="lazy"></div>
     </div>
   </section>
-</main>
+  <section class="section" id="lab" aria-labelledby="lab-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="lab-h">측정 의뢰서의 색칠을 글 · 기록 · 금형 핀과 자동으로 대조합니다.</h2>
+        <p>측정실 접수 화면이 의뢰서 도면에 칠한 번호를 읽어 의뢰 글, 공구 교체 기록, 지금 걸린 금형의 핀 기록과 맞춰 봅니다. 맞으면 파랑, 핀이 다르면 주황, 칠했는데 글과 기록에 없으면 빨강으로 다시 칠해 접수자가 빠진 것을 바로 봅니다.</p>
+        <p class="when">만든 날 2026-12-02 · 마지막 고침 2026-12-09</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/lab.png" srcset="img/lab_800.png 800w, img/lab.png 2400w" sizes="(max-width: 639px) 100vw, 1280px" alt="측정실 접수: 의뢰 목록과 의뢰서 도면 위 번호를 판정 색으로 다시 칠한 화면 (품번 · 핀 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="fill" aria-labelledby="fill-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="fill-h">측정 파일을 끌어다 놓으면 고객 성적서 빈칸이 채워집니다.</h2>
+        <p>빈 성적서 양식과 시트를 고르면 규격 글자를 풀어 측정 요소와 짝짓고 시료 칸마다 값을 넣습니다. 한 양식에서 125칸을 채웠고, 짝이 둘 이상이거나 규격을 못 푼 줄은 의심 목록으로 따로 내 사람이 채웁니다.</p>
+        <p class="when">만든 날 2026-11-27 · 마지막 고침 2026-12-02</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/fill.png" srcset="img/fill_800.png 800w, img/fill.png 1070w" sizes="(max-width: 639px) 100vw, 1280px" alt="자동으로 채운 고객 성적서: 규격 줄마다 시료 1~5 칸에 들어간 값 (규격 · 값 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="edgefix" aria-labelledby="edgefix-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="edgefix-h">두 라인 성적서를 불러오면 엣지 보정량이 바로 나옵니다.</h2>
+        <p>성적서 불러오기 단추로 라인별 성적서를 읽어 SPEC · ACT 표를 채우고, 치수마다 몇 mm 를 멀게 · 짧게 고칠지와 #30 공정에서 고칠 짝, 고친 뒤 예상 값을 판정 표로 냅니다.</p>
+        <p class="when">만든 날 2026-11-19 · 마지막 고침 2026-11-21</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/edgefix.png" srcset="img/edgefix_800.png 800w, img/edgefix.png 1906w" sizes="(max-width: 639px) 100vw, 1280px" alt="엣지 수정 시트: 성적서 불러오기 단추, 라인별 SPEC · ACT 표, 판정 표 (값 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="mold" aria-labelledby="mold-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="mold-h">호기마다 지금 걸린 금형과 마지막 수리를 한 표로 봅니다.</h2>
+        <p>공장 생산 시스템에서 주조 호기별 금형, 걸린 시각, 마지막 수리(사내 · 라인)와 수리 끝 시각을 받아 대시보드에 띄웁니다. 측정 결과가 바뀌었을 때 금형이 바뀐 것인지 바로 확인합니다.</p>
+        <p class="when">만든 날 2026-12-02 · 마지막 고침 2026-12-07</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/mold.png" srcset="img/mold_800.png 800w, img/mold.png 2400w" sizes="(max-width: 639px) 100vw, 1280px" alt="주조 금형 교체 화면: 동 · 호기별 금형, 걸린 시각, 마지막 수리 (품번 · 금형 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="nc" aria-labelledby="nc-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="nc-h">측정 치수를 깎은 NC 프로그램과 공구를 3D 위에서 찾습니다.</h2>
+        <p>성적서 3D 화면에서 측정 지점을 고르면 그 자리를 깎은 공정 · NC 프로그램 번호와 황삭 · 정삭 공구를 카드로 띄웁니다. 치수가 틀렸을 때 어느 공구를 볼지 도면과 NC 를 뒤지지 않고 바로 압니다.</p>
+        <p class="when">만든 날 2026-11-17 · 마지막 고침 2026-11-24</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/nc.png" srcset="img/nc_800.png 800w, img/nc.png 1810w" sizes="(max-width: 639px) 100vw, 1280px" alt="3D 모델 위 측정 지점 카드: 그 자리를 깎은 NC 프로그램과 황삭 · 정삭 공구 (값 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="sojae" aria-labelledby="sojae-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="sojae-h">소재 성적서 측정 자리와 추이를 한 장으로 만듭니다.</h2>
+        <p>소재 성적서의 측정 자리를 도면 위에 표시하고, 자리마다 최근 샘플 값의 추이 그래프와 공정능력(Cp · Cpk)을 붙여 엑셀 한 파일로 냅니다. 누를 자리가 374곳인 성적서도 49초에 만듭니다.</p>
+        <p class="when">만든 날 2026-12-09</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/sojae.png" srcset="img/sojae_800.png 800w, img/sojae.png 1360w" sizes="(max-width: 639px) 100vw, 1280px" alt="소재 추이: 도면 위 측정 자리 표시와 자리별 추이 그래프 (값 가림)" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="nmp" aria-labelledby="nmp-h">
+    <div class="wrap">
+      <div class="grid fill">
+      <div class="section-head span-5">
+        <h2 id="nmp-h">측정 엑셀 성적서를 다른 측정기 프로그램 형식으로 바꿉니다.</h2>
+        <p>PC-DMIS 엑셀 성적서를 창에 여러 개 끌어다 놓으면 뉴로메저가 읽는 NMP 파일로 바꿉니다. 치수 종류를 코드로 옮기지 못한 줄은 파일마다 의심 수로 알려 사람이 확인합니다.</p>
+        <p class="when">만든 날 2026-11-25 · 마지막 고침 2026-11-26</p>
+      </div>
+      <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/nmp.png" srcset="img/nmp_800.png 800w, img/nmp.png 1438w" sizes="(max-width: 639px) 100vw, 1280px" alt="NMP 변환 창: 성적서 세 개를 변환한 결과와 의심 수" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="small" aria-labelledby="small-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="small-h">반복 일을 덜어 준 작은 도구</h2>
+      </div>
+      <div class="grid tiny">
+        <article class="card card--open span-3"><h3>다시 켜기</h3><p>측정 PC 도구가 멈추면 스스로 다시 켭니다.</p><p class="when">2026-11-18 ~ 11-19</p></article>
+        <article class="card card--open span-3"><h3>GOM 서버 복사</h3><p>GOM 결과를 서버 폴더로 옮겨 둡니다.</p><p class="when">2026-11-13 ~ 11-14</p></article>
+        <article class="card card--open span-3"><h3>변경점 모음</h3><p>생산변경점 성적서를 한 폴더에 모읍니다.</p><p class="when">2026-10-30 ~ 12-01</p></article>
+        <article class="card card--open span-3"><h3>변경점대장 채우기</h3><p>변경점대장 칸을 측정 결과로 채웁니다.</p><p class="when">2026-12-04</p></article>
+      </div>
+      <div class="section-head" id="log" style="margin-top: 64px">
+        <h2 id="log-h">포트폴리오 업데이트 기록</h2>
+      </div>
+      <ul class="log">
+        <li><b>2026-11-02</b>첫 판: 대시보드 · 3D · 가동 현황 · 업무일지 · 표제란 저장 화면</li>
+        <li><b>2026-11-03</b>성적서에서 도면 자리 바로 보기(3D · 형상 · 조도), PDF 받기</li>
+        <li><b>2026-11-04</b>기능마다 결론 한 문장을 제목으로</li>
+        <li><b>2026-11-05</b>형상 짝짓기 · 3D 점정보 추가, 긴 설명을 사진으로 바꿈</li>
+        <li><b>2026-11-11</b>형상 '도면에서 고르기', 업무일지에서 변경점 결과 바로 보기</li>
+        <li><b>2026-11-13</b>엣지 커브 자동 저장 추가, 페이지 새 디자인</li>
+        <li><b>2026-12-09</b>측정실 접수 · 성적서 채우기 · 엣지 수정 · 금형 교체 · NC 짝 · 소재 추이 · NMP 변환 추가, 항목마다 만든 날 · 고친 날</li>
+      </ul>
+    </div>
+  </section></main>
 
 <footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
         <h2 id="close-h">측정실 손일은 도구가 맡습니다</h2>
-        <p>엣지 커브 저장부터 업무일지까지, 여섯 기능을 차례로 볼 수 있습니다.</p>
+        <p>엣지 커브 저장부터 업무일지까지, 열세 기능과 작은 도구 넷을 차례로 볼 수 있습니다.</p>
       </div>
       <a class="btn btn--primary btn--xl btn--wide" href="#edge">처음부터 보기<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
@@ -240,9 +361,9 @@
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>측정 자동화</a>
           <p class="footer__lede">측정실이 손으로 하던 성적서 저장 · 정리 · 점검을 자동으로 바꾼 작업입니다.</p>
         </div>
-        <div class="span-2 start-7 footer__col"><h3>측정 PC</h3><ul><li><a href="#edge">엣지 커브</a></li><li><a href="#save">자동 저장</a></li></ul></div>
-        <div class="span-2 start-9 footer__col"><h3>점검</h3><ul><li><a href="#title">제목 검사</a></li><li><a href="#pair">짝짓기</a></li></ul></div>
-        <div class="span-2 start-11 footer__col"><h3>보기</h3><ul><li><a href="#points">3D 점정보</a></li><li><a href="#journal">업무일지</a></li></ul></div>
+        <div class="span-2 start-7 footer__col"><h3>측정 PC</h3><ul><li><a href="#edge">엣지 커브</a></li><li><a href="#save">자동 저장</a></li><li><a href="#edgefix">엣지 수정</a></li><li><a href="#nmp">NMP 변환</a></li></ul></div>
+        <div class="span-2 start-9 footer__col"><h3>점검</h3><ul><li><a href="#title">제목 검사</a></li><li><a href="#pair">짝짓기</a></li><li><a href="#lab">측정실 접수</a></li><li><a href="#fill">성적서 채우기</a></li></ul></div>
+        <div class="span-2 start-11 footer__col"><h3>보기</h3><ul><li><a href="#points">3D 점정보</a></li><li><a href="#journal">업무일지</a></li><li><a href="#mold">금형 교체</a></li><li><a href="#nc">NC 짝</a></li><li><a href="#sojae">소재 추이</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 측정 자동화 · 화면의 품번 · LOT · 치수 · 측정값은 가렸습니다</span>
