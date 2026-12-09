@@ -241,7 +241,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="lab-h">측정 의뢰서의 색칠을 글 · 기록 · 금형 핀과 자동으로 대조합니다.</h2>
-        <p>측정실 접수 화면이 의뢰서 도면에 칠한 번호를 읽어 의뢰 글, 공구 교체 기록, 지금 걸린 금형의 핀 기록과 맞춰 봅니다. 맞으면 파랑, 핀이 다르면 주황, 칠했는데 글과 기록에 없으면 빨강으로 다시 칠해 접수자가 빠진 것을 바로 봅니다.</p>
+        <p>파랑 맞음 · 주황 핀 다름 · 빨강 기록 없음으로 다시 칠해 빠진 것을 바로 봅니다.</p>
         <p class="when">만든 날 2026-12-02 · 마지막 고침 2026-12-09</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/lab.png" srcset="img/lab_800.png 800w, img/lab.png 2400w" sizes="(max-width: 639px) 100vw, 1280px" alt="측정실 접수: 의뢰 목록과 의뢰서 도면 위 번호를 판정 색으로 다시 칠한 화면 (품번 · 핀 가림)" loading="lazy"></div>
@@ -253,7 +253,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="fill-h">측정 파일을 끌어다 놓으면 고객 성적서 빈칸이 채워집니다.</h2>
-        <p>빈 성적서 양식과 시트를 고르면 규격 글자를 풀어 측정 요소와 짝짓고 시료 칸마다 값을 넣습니다. 한 양식에서 125칸을 채웠고, 짝이 둘 이상이거나 규격을 못 푼 줄은 의심 목록으로 따로 내 사람이 채웁니다.</p>
+        <p>한 양식에 125칸을 채웠고, 애매한 줄은 의심 목록으로 남깁니다.</p>
         <p class="when">만든 날 2026-11-27 · 마지막 고침 2026-12-02</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/fill.png" srcset="img/fill_800.png 800w, img/fill.png 1070w" sizes="(max-width: 639px) 100vw, 1280px" alt="자동으로 채운 고객 성적서: 규격 줄마다 시료 1~5 칸에 들어간 값 (규격 · 값 가림)" loading="lazy"></div>
@@ -265,7 +265,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="edgefix-h">두 라인 성적서를 불러오면 엣지 보정량이 바로 나옵니다.</h2>
-        <p>성적서 불러오기 단추로 라인별 성적서를 읽어 SPEC · ACT 표를 채우고, 치수마다 몇 mm 를 멀게 · 짧게 고칠지와 #30 공정에서 고칠 짝, 고친 뒤 예상 값을 판정 표로 냅니다.</p>
+        <p>치수마다 멀게 · 짧게 고칠 양과 고친 뒤 예상 값을 냅니다.</p>
         <p class="when">만든 날 2026-11-19 · 마지막 고침 2026-11-21</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/edgefix.png" srcset="img/edgefix_800.png 800w, img/edgefix.png 1906w" sizes="(max-width: 639px) 100vw, 1280px" alt="엣지 수정 시트: 성적서 불러오기 단추, 라인별 SPEC · ACT 표, 판정 표 (값 가림)" loading="lazy"></div>
@@ -277,7 +277,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="mold-h">호기마다 지금 걸린 금형과 마지막 수리를 한 표로 봅니다.</h2>
-        <p>공장 생산 시스템에서 주조 호기별 금형, 걸린 시각, 마지막 수리(사내 · 라인)와 수리 끝 시각을 받아 대시보드에 띄웁니다. 측정 결과가 바뀌었을 때 금형이 바뀐 것인지 바로 확인합니다.</p>
+        <p>측정값이 바뀌면 금형 교체 때문인지 바로 확인합니다.</p>
         <p class="when">만든 날 2026-12-02 · 마지막 고침 2026-12-07</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/mold.png" srcset="img/mold_800.png 800w, img/mold.png 2400w" sizes="(max-width: 639px) 100vw, 1280px" alt="주조 금형 교체 화면: 동 · 호기별 금형, 걸린 시각, 마지막 수리 (품번 · 금형 가림)" loading="lazy"></div>
@@ -289,7 +289,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="nc-h">측정 치수를 깎은 NC 프로그램과 공구를 3D 위에서 찾습니다.</h2>
-        <p>성적서 3D 화면에서 측정 지점을 고르면 그 자리를 깎은 공정 · NC 프로그램 번호와 황삭 · 정삭 공구를 카드로 띄웁니다. 치수가 틀렸을 때 어느 공구를 볼지 도면과 NC 를 뒤지지 않고 바로 압니다.</p>
+        <p>치수가 틀리면 볼 공구를 도면 · NC 를 뒤지지 않고 압니다.</p>
         <p class="when">만든 날 2026-11-17 · 마지막 고침 2026-11-24</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/nc.png" srcset="img/nc_800.png 800w, img/nc.png 1810w" sizes="(max-width: 639px) 100vw, 1280px" alt="3D 모델 위 측정 지점 카드: 그 자리를 깎은 NC 프로그램과 황삭 · 정삭 공구 (값 가림)" loading="lazy"></div>
@@ -301,7 +301,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="sojae-h">소재 성적서 측정 자리와 추이를 한 장으로 만듭니다.</h2>
-        <p>소재 성적서의 측정 자리를 도면 위에 표시하고, 자리마다 최근 샘플 값의 추이 그래프와 공정능력(Cp · Cpk)을 붙여 엑셀 한 파일로 냅니다. 누를 자리가 374곳인 성적서도 49초에 만듭니다.</p>
+        <p>도면 위 자리 표시와 자리별 추이 · Cpk 를 엑셀 한 파일로, 374곳도 49초.</p>
         <p class="when">만든 날 2026-12-09</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/sojae.png" srcset="img/sojae_800.png 800w, img/sojae.png 1360w" sizes="(max-width: 639px) 100vw, 1280px" alt="소재 추이: 도면 위 측정 자리 표시와 자리별 추이 그래프 (값 가림)" loading="lazy"></div>
@@ -313,7 +313,7 @@
       <div class="grid fill">
       <div class="section-head span-5">
         <h2 id="nmp-h">측정 엑셀 성적서를 다른 측정기 프로그램 형식으로 바꿉니다.</h2>
-        <p>PC-DMIS 엑셀 성적서를 창에 여러 개 끌어다 놓으면 뉴로메저가 읽는 NMP 파일로 바꿉니다. 치수 종류를 코드로 옮기지 못한 줄은 파일마다 의심 수로 알려 사람이 확인합니다.</p>
+        <p>PC-DMIS 엑셀을 끌어다 놓으면 뉴로메저 NMP 로, 못 옮긴 줄은 의심 수로 알립니다.</p>
         <p class="when">만든 날 2026-11-25 · 마지막 고침 2026-11-26</p>
       </div>
       <div class="frame frame--photo frame--fill shot shot--contain span-6 start-7"><img class="frame__img" src="img/nmp.png" srcset="img/nmp_800.png 800w, img/nmp.png 1438w" sizes="(max-width: 639px) 100vw, 1280px" alt="NMP 변환 창: 성적서 세 개를 변환한 결과와 의심 수" loading="lazy"></div>
