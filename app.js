@@ -1,4 +1,4 @@
-/* 미니멀 2열 카드 포트폴리오 상세 모달 & 인쇄 제어 */
+/* 사진 중심 갤러리 모달 & 인쇄 제어 */
 (function () {
   'use strict';
 
@@ -9,56 +9,86 @@
     });
   }
 
-  const cards = Array.from(document.querySelectorAll('.work-card'));
-  const modal = document.getElementById('caseModal');
+  const modal = document.getElementById('galleryModal');
   const modalTitle = document.getElementById('modalTitle');
+  const modalCount = document.getElementById('modalCount');
   const modalStage = document.getElementById('modalStage');
   const modalImg = document.getElementById('modalImg');
-  const modalProblem = document.getElementById('modalProblem');
-  const modalSolution = document.getElementById('modalSolution');
-  const modalEffect = document.getElementById('modalEffect');
+  const modalCaption = document.getElementById('modalCaption');
+  const modalThumbs = document.getElementById('modalThumbs');
   const modalZoom = document.getElementById('modalZoom');
   const modalPrev = document.getElementById('modalPrev');
   const modalNext = document.getElementById('modalNext');
   const modalClose = document.getElementById('modalClose');
 
-  if (!modal || cards.length === 0) return;
+  if (!modal) return;
 
-  let currentIdx = 0;
+  let activeShots = [];
+  let activeCaseTitle = '';
+  let activeIndex = 0;
   let lastTrigger = null;
 
   function setZoom(zoomed) {
-    if (!modalStage || !modalZoom) return;
     modalStage.classList.toggle('is-zoomed', zoomed);
     modalZoom.setAttribute('aria-pressed', String(zoomed));
-    modalZoom.textContent = zoomed ? '맞추기' : '확대';
+    modalZoom.textContent = zoomed ? '화면에 맞추기' : '원본 확대';
   }
 
-  function renderModal(idx) {
-    currentIdx = (idx + cards.length) % cards.length;
-    const card = cards[currentIdx];
-    const num = card.getAttribute('data-num') || '';
-    const title = card.getAttribute('data-title') || '';
-    const img = card.getAttribute('data-img') || '';
-
+  function renderShot(index) {
+    if (activeShots.length === 0) return;
+    activeIndex = (index + activeShots.length) % activeShots.length;
+    const item = activeShots[activeIndex];
     setZoom(false);
-    modalTitle.textContent = num + '. ' + title;
-    modalImg.src = img;
-    modalImg.alt = title + ' 예시 화면';
-    modalProblem.textContent = card.getAttribute('data-problem') || '';
-    modalSolution.textContent = card.getAttribute('data-solution') || '';
-    modalEffect.textContent = card.getAttribute('data-effect') || '';
+    modalTitle.textContent = activeCaseTitle;
+    modalCount.textContent = (activeIndex + 1) + ' / ' + activeShots.length;
+    modalImg.src = item.src;
+    modalImg.alt = item.caption;
+    modalCaption.textContent = item.caption;
+
+    Array.from(modalThumbs.children).forEach(function (el, idx) {
+      el.classList.toggle('is-active', idx === activeIndex);
+    });
   }
 
-  function openModal(idx, trigger) {
+  function buildThumbs() {
+    modalThumbs.innerHTML = '';
+    activeShots.forEach(function (item, idx) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'modal__thumb' + (idx === activeIndex ? ' is-active' : '');
+      btn.setAttribute('aria-label', item.caption);
+      const im = document.createElement('img');
+      im.src = item.src;
+      im.alt = '';
+      btn.appendChild(im);
+      btn.addEventListener('click', function () {
+        renderShot(idx);
+      });
+      modalThumbs.appendChild(btn);
+    });
+  }
+
+  function openGallery(caseEl, startIdx, trigger) {
+    const titleEl = caseEl.querySelector('.case-box__title');
+    activeCaseTitle = titleEl ? titleEl.textContent.trim() : '';
+    const raw = caseEl.getAttribute('data-shots') || '[]';
+    try {
+      activeShots = JSON.parse(raw);
+    } catch (e) {
+      activeShots = [];
+    }
+    if (activeShots.length === 0) return;
+
     lastTrigger = trigger || null;
-    renderModal(idx);
+    activeIndex = startIdx || 0;
+    buildThumbs();
+    renderShot(activeIndex);
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
-    if (modalClose) modalClose.focus();
+    modalClose.focus();
   }
 
-  function closeModal() {
+  function closeGallery() {
     modal.hidden = true;
     setZoom(false);
     document.body.style.overflow = '';
@@ -67,52 +97,46 @@
     }
   }
 
-  cards.forEach(function (card, idx) {
-    card.addEventListener('click', function () {
-      openModal(idx, card);
+  document.querySelectorAll('.case-box').forEach(function (caseEl) {
+    const mainBtn = caseEl.querySelector('.main-shot');
+    if (mainBtn) {
+      mainBtn.addEventListener('click', function () {
+        openGallery(caseEl, 0, mainBtn);
+      });
+    }
+    caseEl.querySelectorAll('.thumb-btn').forEach(function (tBtn) {
+      tBtn.addEventListener('click', function () {
+        const idx = parseInt(tBtn.getAttribute('data-idx') || '0', 10);
+        openGallery(caseEl, idx, tBtn);
+      });
     });
   });
 
-  if (modalZoom) {
-    modalZoom.addEventListener('click', function () {
-      setZoom(!modalStage.classList.contains('is-zoomed'));
-    });
-  }
-  if (modalImg) {
-    modalImg.addEventListener('click', function () {
-      setZoom(!modalStage.classList.contains('is-zoomed'));
-    });
-  }
-  if (modalPrev) modalPrev.addEventListener('click', function () { renderModal(currentIdx - 1); });
-  if (modalNext) modalNext.addEventListener('click', function () { renderModal(currentIdx + 1); });
-  if (modalClose) modalClose.addEventListener('click', closeModal);
+  modalZoom.addEventListener('click', function () {
+    setZoom(!modalStage.classList.contains('is-zoomed'));
+  });
+  modalImg.addEventListener('click', function () {
+    setZoom(!modalStage.classList.contains('is-zoomed'));
+  });
+  modalPrev.addEventListener('click', function () { renderShot(activeIndex - 1); });
+  modalNext.addEventListener('click', function () { renderShot(activeIndex + 1); });
+  modalClose.addEventListener('click', closeGallery);
 
   modal.addEventListener('click', function (e) {
-    if (e.target === modal) closeModal();
+    if (e.target === modal || e.target === modalStage) closeGallery();
   });
 
-  const focusables = [modalZoom, modalPrev, modalNext, modalClose].filter(Boolean);
   document.addEventListener('keydown', function (e) {
     if (modal.hidden) return;
     if (e.key === 'Escape') {
       e.preventDefault();
-      closeModal();
+      closeGallery();
     } else if (e.key === 'ArrowLeft') {
       e.preventDefault();
-      renderModal(currentIdx - 1);
+      renderShot(activeIndex - 1);
     } else if (e.key === 'ArrowRight') {
       e.preventDefault();
-      renderModal(currentIdx + 1);
-    } else if (e.key === 'Tab' && focusables.length > 0) {
-      const first = focusables[0];
-      const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
-      }
+      renderShot(activeIndex + 1);
     }
   });
 })();
