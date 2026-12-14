@@ -2,14 +2,9 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>3차원측정 · 공정검사 · 품질 데이터 자동화 포트폴리오</title>
-  <meta name="description" content="3차원측정(CMM)·공정검사·자동차 품질관리 현장에서 성적서 저장, 제목 점검, 도면 짝짓기, 3D 편차, 금형·핀 대조, 출하 성적서 작성을 자동화한 실무 포트폴리오입니다.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="3차원측정 · 공정검사 · 품질 데이터 자동화 포트폴리오">
-  <meta property="og:description" content="측정 현장의 실수와 반복 수작업을 해결한 6대 품질 자동화 구축 사례">
-  <meta property="og:image" content="https://chanpp.github.io/portfolio/share.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3차원측정 · 공정검사 · 품질 자동화 포트폴리오</title>
+  <meta name="description" content="3차원측정(CMM)·공정검사·자동차 품질관리 현장에서 직접 설계·운영한 6대 품질 자동화 포트폴리오입니다.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0f2942">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -17,644 +12,270 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">본문으로 바로가기</a>
-
   <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="#summary">
-        <span class="brand__icon" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M8 1.5L14 5v6l-6 3.5L2 11V5l6-3.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-            <path d="M8 8v6.5M8 8l6-3M8 8L2 5" stroke="currentColor" stroke-width="1.3"/>
-          </svg>
-        </span>
-        <span>측정 · 품질 자동화 포트폴리오</span>
-      </a>
-
-      <nav class="nav" id="mainNav" aria-label="포트폴리오 목차">
-        <a class="nav__link is-active" href="#summary">요약</a>
-        <a class="nav__link" href="#flow">현장 흐름</a>
-        <a class="nav__link" href="#cases">6대 과제</a>
-        <a class="nav__link" href="#tools">보조 도구</a>
-        <a class="nav__link" href="#timeline">구축 이력</a>
+      <a class="brand" href="#top">측정 · 품질 자동화 포트폴리오</a>
+      <nav class="topbar__nav" aria-label="주요 메뉴">
+        <a class="topbar__link" href="#cases">6대 과제</a>
+        <a class="topbar__link" href="#about">역량 · 이력</a>
+        <button class="btn-print" type="button" id="printBtn">PDF 저장 / 인쇄</button>
       </nav>
-
-      <div class="topbar__actions">
-        <button class="btn btn--primary" type="button" id="printBtn" aria-label="PDF 저장 또는 인쇄">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M4 6V2h8v4M4 12H2.5A1.5 1.5 0 0 1 1 10.5v-3A1.5 1.5 0 0 1 2.5 6h11A1.5 1.5 0 0 1 15 7.5v3a1.5 1.5 0 0 1-1.5 1.5H12M4 9.5h8V14H4V9.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-          </svg>
-          <span class="btn--print-text">PDF 저장 / 인쇄</span>
-        </button>
-        <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="메뉴 열기">
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M2.5 5h13M2.5 9h13M2.5 13h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- 1. 요약 히어로 -->
-    <section class="hero" id="summary" aria-labelledby="hero-title">
+  <main id="top">
+    <!-- 1. 상단 1분 요약 -->
+    <section class="hero" aria-labelledby="hero-h">
       <div class="container">
-        <span class="hero__badge">3차원측정(CMM) · 공정검사 · 자동차 품질관리 실무 포트폴리오</span>
-        <h1 class="hero__title" id="hero-title">측정 현장의 실수와 반복 수작업을 끝낸 품질 자동화 시스템</h1>
-        <p class="hero__lead">
-          자동차 부품 측정실 현장에서 직접 3차원측정기·형상·조도·3D 스캐너 성적서를 다루며 겪은
-          <strong>저장 실수, 프로그램 원본 덮어쓰기, 도면 치수 대조 누락, 금형·핀 확인 지연, 출하 성적서 반복 기입</strong>을
-          현장 친화적 자동화 도구로 해결하고, 다기종 측정 PC와 타 공장까지 확장 운영한 기록입니다.
+        <span class="hero__kicker">3차원측정(CMM) · 공정검사 · 자동차 품질관리</span>
+        <h1 class="hero__title" id="hero-h">측정 현장의 실수와 반복 수작업을 끝낸 품질 자동화</h1>
+        <p class="hero__sub">
+          PC-DMIS · 뉴로메저 · GOM 3D · 형상/조도 측정 현장에서 발생한 저장 실수, 원본 덮어쓰기, 도면 대조 누락, 출하 성적서 반복 기입을 직접 자동화해 다수의 측정 PC와 타 공장까지 확장 운영했습니다.
         </p>
 
-        <ul class="skill-tags" aria-label="다루는 장비 및 실무 역량">
-          <li>PC-DMIS (CMM)</li>
-          <li>뉴로메저 (CMM)</li>
-          <li>GOM 3D 스캔</li>
-          <li>형상 · 조도 측정기</li>
-          <li>도면 치수 · 공차 판정</li>
-          <li>QMS / TMS 금형 연동</li>
-          <li>출하 성적서 · Cpk 추이</li>
-          <li>무중단 배포 · 원본 보호</li>
-        </ul>
-
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-card__num">327 / 328건</div>
-            <div class="kpi-card__label">엣지 커브 자동 측정 일치</div>
-            <p class="kpi-card__sub">수동 지정값 대비 0.1 µm 이내 일치</p>
+        <div class="kpi-strip">
+          <div class="kpi">
+            <div class="kpi__val">327 / 328건</div>
+            <div class="kpi__lbl">엣지 자동 산출 (0.1 µm 이내 일치)</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-card__num">374곳 · 49초</div>
-            <div class="kpi-card__label">소재 자리 · 추이 · Cpk 생성</div>
-            <p class="kpi-card__sub">도면 위치 표시·핀 교환 색 구분까지 일괄</p>
+          <div class="kpi">
+            <div class="kpi__val">374곳 · 49초</div>
+            <div class="kpi__lbl">소재 추이 · Cpk 자동 리포트</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-card__num">10초 → 0.1초</div>
-            <div class="kpi-card__label">측정실접수 이력 조회 속도</div>
-            <p class="kpi-card__sub">올해·작년 전체 이력 사전 캐시 통교체</p>
+          <div class="kpi">
+            <div class="kpi__val">10초 → 0.1초</div>
+            <div class="kpi__lbl">측정실접수 전체 이력 조회</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-card__num">125칸 자동</div>
-            <div class="kpi-card__label">고객 출하 성적서 자동 채움</div>
-            <p class="kpi-card__sub">드래그 앤 드롭 기입 + 애매한 줄 의심 분리</p>
+          <div class="kpi">
+            <div class="kpi__val">125칸 자동</div>
+            <div class="kpi__lbl">고객 출하 성적서 매칭 입력</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. 현장 전체 흐름도 -->
-    <section class="section section--alt" id="flow" aria-labelledby="flow-title">
+    <!-- 2. 6대 핵심 과제 (2열 카드 그리드) -->
+    <section class="section" id="cases" aria-labelledby="cases-h">
       <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">System Architecture</p>
-          <h2 class="section-title" id="flow-title">측정부터 출하·보고까지 한 줄로 이어지는 현장 흐름</h2>
-          <p class="section-desc">
-            측정자가 표제란에서 <strong>'적용'</strong> 한 번만 누르면, 저장·오류 점검·DB 수집·도면/금형 대조·업무일지·가동률 집계까지 끊김 없이 이어집니다.
-          </p>
+        <div class="section__head">
+          <h2 class="section__title" id="cases-h">핵심 현장 자동화 과제 6선</h2>
+          <p class="section__hint">카드를 누르면 문제·해결·효과와 큰 화면을 볼 수 있습니다.</p>
         </div>
 
-        <div class="flow-box" role="img" aria-label="측정기에서 표제란 저장, 자동 수집 및 점검, 도면 및 금형 대조, 업무일지 및 출하 성적서로 이어지는 5단계 현장 흐름도">
-          <svg class="flow-svg" viewBox="0 0 1060 175" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <defs>
-              <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
-              </marker>
-            </defs>
-            <!-- 단계 1 -->
-            <rect x="8" y="20" width="182" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-            <rect x="8" y="20" width="182" height="32" rx="12" fill="#0f2942"/>
-            <rect x="8" y="40" width="182" height="12" fill="#0f2942"/>
-            <text x="99" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">1. 현장 측정기</text>
-            <text x="99" y="76" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="600">CMM (PC-DMIS · 뉴로메저)</text>
-            <text x="99" y="99" text-anchor="middle" fill="#334155" font-size="12">GOM 3D 스캐너</text>
-            <text x="99" y="121" text-anchor="middle" fill="#334155" font-size="12">형상 · 조도 측정기</text>
-            <text x="99" y="143" text-anchor="middle" fill="#64748b" font-size="11">다기종 실측 성적서 생성</text>
+        <div class="card-grid">
+          <button class="work-card" type="button"
+            data-num="01"
+            data-title="표제란 원클릭 저장 · 제목 실수 검사 · 원본 보호"
+            data-img="img/case-01.svg"
+            data-problem="폴더·파일명 수동 입력 시 날짜·LOT 오타가 잦았고, 실수로 측정 프로그램 원본(.PRG/.dmi)을 덮어쓰는 위험이 상존했습니다."
+            data-solution="표제란 '적용' 한 번으로 제목 검사 → 프로그램·엑셀·PDF 저장을 일괄 실행하고, .PRG 읽기전용 자동 유지 및 .dmi 변경 시 원본 복원·수동 저장 격리를 적용했습니다."
+            data-effect="PC-DMIS와 뉴로메저를 같은 저장 흐름으로 통일해 작업자 오입력을 사전 차단하고 프로그램 원본 훼손 사고를 원천 방지했습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-01.svg" alt="표제란 원클릭 저장 및 제목 실수 검사 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 01</span>
+                <span class="work-card__metric">원본 훼손 0건</span>
+              </div>
+              <h3 class="work-card__title">표제란 원클릭 저장 · 원본 보호</h3>
+              <p class="work-card__desc">'적용' 한 번으로 제목 검사·저장·원본 보호까지 일괄 처리하고 오타는 업무일지에 자동 검출합니다.</p>
+              <p class="print-only-detail">효과: PC-DMIS·뉴로메저 저장 흐름 통일, 오입력 사전 차단 및 원본 보호</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
 
-            <line x1="192" y1="88" x2="218" y2="88" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowHead)"/>
+          <button class="work-card" type="button"
+            data-num="02"
+            data-title="엣지 커브 자동 측정 · 시트 기록 · 보정량 산출"
+            data-img="img/case-02.svg"
+            data-problem="엣지 스캔 4곳을 수동으로 확대해 점을 찍고 커브 저장·엑셀 기록 시트 입력·라인별 보정량 계산까지 반복 작업이 많았습니다."
+            data-solution="10° 이상 꺾임 구간 양 끝점을 자동 산출해 포커스 비방해 창으로 띄우고, '적용' 뒤 커브 저장과 기록 시트 자동 기입·두 라인 보정량 계산까지 연결했습니다."
+            data-effect="실측 커브 328개 중 327개(99.7%)가 수동 점 지정값과 0.1 µm 이내로 일치했으며 덮어쓰기 방지 알림으로 신뢰성을 확보했습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-02.svg" alt="엣지 커브 자동 점 산출 및 보정량 계산 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 02</span>
+                <span class="work-card__metric">327/328 · 0.1 µm</span>
+              </div>
+              <h3 class="work-card__title">엣지 커브 자동 측정 · 보정량 산출</h3>
+              <p class="work-card__desc">10° 꺾임 구간 끝점을 자동 계산해 커브 저장·기록 시트 기입·두 라인 보정량까지 산출합니다.</p>
+              <p class="print-only-detail">효과: 328건 중 327건 0.1 µm 이내 일치, 기록 시트 덮어쓰기 방지</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
 
-            <!-- 단계 2 -->
-            <rect x="224" y="20" width="182" height="135" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
-            <rect x="224" y="20" width="182" height="32" rx="12" fill="#1d4ed8"/>
-            <rect x="224" y="40" width="182" height="12" fill="#1d4ed8"/>
-            <text x="315" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">2. 표제란 · 원본 보호</text>
-            <text x="315" y="76" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="600">'적용' 원클릭 저장</text>
-            <text x="315" y="99" text-anchor="middle" fill="#334155" font-size="12">PRG · 엑셀 · PDF · 커브</text>
-            <text x="315" y="121" text-anchor="middle" fill="#334155" font-size="12">.PRG 읽기전용 자동 유지</text>
-            <text x="315" y="143" text-anchor="middle" fill="#64748b" font-size="11">.dmi 변경 시 원본 복원</text>
+          <button class="work-card" type="button"
+            data-num="03"
+            data-title="도면 치수 1:1 짝짓기 · 3D 평면 편차 · NC 공구 추적"
+            data-img="img/case-03.svg"
+            data-problem="형상·조도 측정값의 도면 공차 출처와 평면도 변형 위치, 해당 치수를 가공한 NC 공구를 찾으려면 도면과 NC 파일을 일일이 뒤져야 했습니다."
+            data-solution="형상 PDF를 도면 섹션 치수와 1:1 매칭(도면 클릭 학습)하고 조도는 공정·공구로 위치를 표시하며, 3D 최적 맞춤(Best-fit) 평면 편차와 원인 NC 공구를 연동했습니다."
+            data-effect="불량·편차 발생 시 도면 위치, 공차 기준, 3D 변형 경향, 원인 가공 공구를 한 화면에서 즉시 파악해 조치 시간을 크게 단축했습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-03.svg" alt="도면 치수 짝짓기 및 3D 편차·NC 공구 추적 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 03</span>
+                <span class="work-card__metric">도면 · 3D · NC 연동</span>
+              </div>
+              <h3 class="work-card__title">도면 1:1 짝짓기 · 3D 편차 · NC 공구</h3>
+              <p class="work-card__desc">형상·조도 공차 출처, 3D 평면 편차 컬러맵, 치수 이상 시 원인 가공 공구를 한 번에 확인합니다.</p>
+              <p class="print-only-detail">효과: 도면·공차·3D 변형·원인 공구 즉시 파악으로 현장 조치 시간 단축</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
 
-            <line x1="408" y1="88" x2="434" y2="88" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowHead)"/>
+          <button class="work-card" type="button"
+            data-num="04"
+            data-title="측정실 접수 · GOM 3D 핀 판정 · 금형 수리 · 소재 추이"
+            data-img="img/case-04.svg"
+            data-problem="의뢰서 색칠·금형 핀 교체 이력·3D 스캔 결과 대조와 소재 추이·Cpk 정리, 호기별 금형 수리 확인이 분산되어 조회와 확인이 느렸습니다."
+            data-solution="의뢰서·기록·금형 핀·GOM 3D 핀 구멍 자동 판정을 통합 대조하고, TMS 수리내역/사진·실시간 금형 교체 알림·소재 추이/Cpk 일괄 생성을 구축했습니다."
+            data-effect="올해·작년 전체 이력 조회를 10초→0.1초로 단축했고, 소재 374곳 추이·Cpk를 49초 만에 생성하며 타 동 승인까지 확장했습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-04.svg" alt="측정실 접수 핀 대조 및 소재 추이 Cpk 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 04</span>
+                <span class="work-card__metric">0.1초 조회 · 49초 추이</span>
+              </div>
+              <h3 class="work-card__title">측정실 접수 · GOM 3D 핀 · 소재 추이</h3>
+              <p class="work-card__desc">의뢰서·금형 핀·GOM 3D 자동 판정과 TMS 수리 사진 연동, 소재 374곳 추이·Cpk를 일괄 생성합니다.</p>
+              <p class="print-only-detail">효과: 이력 조회 10초→0.1초, 소재 374곳 49초 생성, 타 동 승인 확장</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
 
-            <!-- 단계 3 -->
-            <rect x="440" y="20" width="182" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-            <rect x="440" y="20" width="182" height="32" rx="12" fill="#0f2942"/>
-            <rect x="440" y="40" width="182" height="12" fill="#0f2942"/>
-            <text x="531" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">3. 자동 수집 · 점검</text>
-            <text x="531" y="76" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="600">성적서 DB 자동 적재</text>
-            <text x="531" y="99" text-anchor="middle" fill="#334155" font-size="12">라인·LOT·날짜 오류 검사</text>
-            <text x="531" y="121" text-anchor="middle" fill="#334155" font-size="12">수동 저장 자동 격리</text>
-            <text x="531" y="143" text-anchor="middle" fill="#64748b" font-size="11">Parquet · DuckDB 고속 조회</text>
+          <button class="work-card" type="button"
+            data-num="05"
+            data-title="다기종 측정기 실시간 가동률 · 주/야간 업무일지 자동화"
+            data-img="img/case-05.svg"
+            data-problem="측정기 5대의 실제 가동 시간·유휴 구간 파악이 어렵고, 주간·야간 근무마다 측정 내역과 변경점 결과를 업무일지에 수기로 옮겨 적어야 했습니다."
+            data-solution="측정 시작·종료 이벤트를 실시간 수집해 식사 제외·10분 이내 간격 연속 가동 기준으로 가동률표를 집계하고, 근무별 업무일지에 3차원·형상·조도 결과를 바로 연결했습니다."
+            data-effect="근무 교대 시 수기 일지 작성 부담을 제거하고 호기별 병목 시간대와 품목별 측정 비중을 객관적 데이터로 관리할 수 있게 되었습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-05.svg" alt="측정기 5대 12시간 가동률 및 자동 업무일지 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 05</span>
+                <span class="work-card__metric">실시간 12h 집계</span>
+              </div>
+              <h3 class="work-card__title">실시간 가동률 · 자동 업무일지</h3>
+              <p class="work-card__desc">측정 이벤트 기반 12시간 가동률표와 주·야간 업무일지를 자동 생성하고 변경점 결과를 바로 엽니다.</p>
+              <p class="print-only-detail">효과: 수기 일지 제거, 호기별 가동률·품목 비중 데이터화</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
 
-            <line x1="624" y1="88" x2="650" y2="88" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowHead)"/>
-
-            <!-- 단계 4 -->
-            <rect x="656" y="20" width="182" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-            <rect x="656" y="20" width="182" height="32" rx="12" fill="#0f2942"/>
-            <rect x="656" y="40" width="182" height="12" fill="#0f2942"/>
-            <text x="747" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">4. 도면 · 3D · 금형 대조</text>
-            <text x="747" y="76" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="600">도면 치수 1:1 공차 판정</text>
-            <text x="747" y="99" text-anchor="middle" fill="#334155" font-size="12">3D 편차 · NC 공구 추적</text>
-            <text x="747" y="121" text-anchor="middle" fill="#334155" font-size="12">의뢰서 · GOM 3D 핀 대조</text>
-            <text x="747" y="143" text-anchor="middle" fill="#64748b" font-size="11">TMS 금형 수리 · 실시간 알림</text>
-
-            <line x1="840" y1="88" x2="866" y2="88" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowHead)"/>
-
-            <!-- 단계 5 -->
-            <rect x="872" y="20" width="180" height="135" rx="12" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
-            <rect x="872" y="20" width="180" height="32" rx="12" fill="#047857"/>
-            <rect x="872" y="40" width="180" height="12" fill="#047857"/>
-            <text x="962" y="41" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">5. 일지 · 가동률 · 출하</text>
-            <text x="962" y="76" text-anchor="middle" fill="#0f172a" font-size="12.5" font-weight="600">주·야간 업무일지 자동화</text>
-            <text x="962" y="99" text-anchor="middle" fill="#334155" font-size="12">12시간 측정기 가동률표</text>
-            <text x="962" y="121" text-anchor="middle" fill="#334155" font-size="12">소재 추이 · Cpk 자동 리포트</text>
-            <text x="962" y="143" text-anchor="middle" fill="#64748b" font-size="11">고객 출하 성적서 자동 채움</text>
-          </svg>
-        </div>
-
-        <div class="pillars">
-          <div class="pillar">
-            <h3>측정 PC 원본 보호 원칙</h3>
-            <p>프로그램·데이터 폴더 쓰기를 원천 제한하고, <code>.PRG</code> 읽기전용 자동 유지 및 뉴로메저 <code>.dmi</code> 자동저장 변경 시 원본 자동 복원으로 측정 기준 훼손을 막았습니다.</p>
-          </div>
-          <div class="pillar">
-            <h3>서명 기반 무중단 자체 업데이트</h3>
-            <p>모든 배포 파일에 RSA 전자서명을 적용해 측정 PC 도구가 유휴 시 스스로 검증·재시작합니다. 작업자를 방해하지 않고 전 호기에 즉시 배포합니다.</p>
-          </div>
-          <div class="pillar">
-            <h3>다공장 · 타 동 확장 검증</h3>
-            <p>주력 동(CMM 5대 + 3D 스캐너)에서 검증한 수집·업무일지·가동률 구조를 타 동(7대)과 타 공장(9대) 측정실까지 확장 적용했습니다.</p>
-          </div>
+          <button class="work-card" type="button"
+            data-num="06"
+            data-title="고객 출하 성적서 자동 채움 · NMP 변환 · 다공장 확장"
+            data-img="img/case-06.svg"
+            data-problem="고객 출하 성적서 양식에 시료 1~5 값을 백여 칸씩 수기 전사할 때 오기입 위험이 컸고, PC-DMIS와 뉴로메저 간 형식 변환도 번거로웠습니다."
+            data-solution="드래그 앤 드롭으로 확정 항목 125칸을 자동 입력하되 애매한 줄은 의심 목록으로 분리 검수하고, PC-DMIS→NMP 변환과 RSA 서명 무중단 배포 구조를 구축했습니다."
+            data-effect="출하 성적서 오기입을 없애고 검수 시간을 줄였으며, 주력 동(5대) 기반 수집·운영 구조를 타 동(7대)과 타 공장(9대)으로 확장했습니다.">
+            <div class="work-card__thumb">
+              <img src="img/case-06.svg" alt="고객 출하 성적서 125칸 자동 채움 및 NMP 변환 예시 화면">
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span class="work-card__num">CASE 06</span>
+                <span class="work-card__metric">125칸 · 다공장 확장</span>
+              </div>
+              <h3 class="work-card__title">출하 성적서 자동 채움 · 기종 변환</h3>
+              <p class="work-card__desc">고객 양식 125칸 자동 입력(의심 분리), PC-DMIS→NMP 변환, 타 동·타 공장 확장을 구현했습니다.</p>
+              <p class="print-only-detail">효과: 출하 오기입 제거, 기종 간 변환, 타 동(7대)·타 공장(9대) 확장</p>
+              <span class="work-card__more">자세히 보기 →</span>
+            </div>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- 3. 6대 핵심 현장 과제 -->
-    <section class="section" id="cases" aria-labelledby="cases-title">
+    <!-- 3. 역량 · 보조 도구 · 이력 (컴팩트 2열) -->
+    <section class="section section--surface" id="about" aria-labelledby="about-h">
       <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Core Case Studies</p>
-          <h2 class="section-title" id="cases-title">현장 문제를 해결한 6대 품질 자동화 과제</h2>
-          <p class="section-desc">
-            각 실제 화면은 <strong>클릭하면 원본 해상도로 크게</strong> 볼 수 있습니다. (품번·고객사·LOT·실측값은 보안상 가림 처리)
-          </p>
+        <div class="section__head">
+          <h2 class="section__title" id="about-h">현장 실무 역량 및 구축 이력</h2>
         </div>
 
-        <div class="cases-list">
-          <!-- 과제 01 -->
-          <article class="case-card" id="case-01">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">01</span>
-                <h3 class="case-card__title">측정 실수 · 프로그램 원본 사고 원천 차단</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">표제란 원클릭 저장</span>
-                <span class="tag">제목 실수 검사</span>
-                <span class="tag">원본 보호</span>
-              </div>
-            </div>
+        <div class="summary-grid">
+          <div class="summary-box">
+            <h3>다루는 장비 · SW 및 운영 원칙</h3>
+            <ul class="chips">
+              <li>PC-DMIS (CMM)</li>
+              <li>뉴로메저 (CMM)</li>
+              <li>GOM 3D 스캔</li>
+              <li>형상 · 조도 측정기</li>
+              <li>QMS / TMS 연동</li>
+              <li>도면 치수 · Cpk</li>
+              <li>Parquet / DuckDB</li>
+              <li>RSA 서명 배포</li>
+            </ul>
+            <ul class="clean-list">
+              <li><strong>원본 보호</strong>: 측정 PC 프로그램·데이터 폴더 쓰기 제한, 읽기전용 유지 및 변경 시 원본 복원</li>
+              <li><strong>무중단 업데이트</strong>: RSA 서명 검증 후 유휴 시 자동 재시작으로 측정 중단 없이 배포</li>
+              <li><strong>상주 보조 도구 4종</strong>: 자동 복구(다시 켜기), GOM 서버 복사, 변경점 모음, 변경점대장 채우기</li>
+            </ul>
+          </div>
 
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>측정자가 폴더 경로와 파일명을 매번 수동 입력하다 날짜·LOT·라인 오타가 잦았고, 실수로 측정 프로그램 원본(<code>.PRG</code>/<code>.dmi</code>)에 덮어쓰는 사고 위험이 상존했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>표제란 '적용' 한 번으로 <strong>제목 검사 → 프로그램 저장 → 엑셀/PDF 저장</strong>을 순차 실행하고, 저장 중 입력 잠금 및 초록/빨강 결과창을 제공합니다. <code>.PRG</code> 읽기전용 자동 유지, <code>.dmi</code> 변경 시 원본 복원, 수동 저장 자동 격리와 업무일지 확인·수정 표를 연동했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>두 종류 측정 프로그램(PC-DMIS·뉴로메저)을 같은 저장 흐름으로 통일해 작업자 오입력을 사전에 차단하고, 원본 프로그램 훼손 사고를 원천 방지했습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--3">
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/pyoje.png" data-caption="01-1. 표제란 화면 — 라인·LOT·날짜 입력 후 '적용' 한 번으로 검사·저장 일괄 실행">
-                  <img src="img/pyoje.png" alt="표제란 화면: 라인·LOT·날짜 칸과 적용 단추" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>표제란 입력</strong> 적용 한 번으로 검사·저장 시작</figcaption>
-              </figure>
-
-              <div class="shot-stack">
-                <figure class="shot-card">
-                  <button class="shot-btn" type="button" data-full="img/save_ing.png" data-caption="01-2. 저장 진행 중 잠금 창 — 저장 완료 전 오조작 방지">
-                    <img src="img/save_ing.png" alt="저장 중 잠금 창" loading="lazy">
-                    <span class="shot-zoom-badge">확대</span>
-                  </button>
-                  <figcaption><strong>저장 중 잠금</strong> 오조작 방지</figcaption>
-                </figure>
-                <figure class="shot-card">
-                  <button class="shot-btn" type="button" data-full="img/save_done.png" data-caption="01-3. 저장 완료 알림 창 — 성공/실패를 색상으로 즉시 확인">
-                    <img src="img/save_done.png" alt="저장 완료 창" loading="lazy">
-                    <span class="shot-zoom-badge">확대</span>
-                  </button>
-                  <figcaption><strong>결과 알림</strong> 초록·빨강 즉시 판별</figcaption>
-                </figure>
-              </div>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/title_check.png" data-caption="01-4. 업무일지 제목 실수 확인·수정 표 — 규칙과 과거 측정 통계로 날짜·LOT 오타를 자동 검출">
-                  <img src="img/title_check_800.png" srcset="img/title_check_800.png 800w, img/title_check.png 2128w" sizes="(max-width: 760px) 100vw, 400px" alt="업무일지 확인·수정 표: 제목 검사가 찾은 날짜 실수와 고침·맞음 단추" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>제목 실수 검출</strong> 오타 자동 표시 · 원클릭 확인</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <!-- 과제 02 -->
-          <article class="case-card" id="case-02">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">02</span>
-                <h3 class="case-card__title">엣지 커브 자동 측정 · 시트 기록 · 보정량 산출</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">커브 자동 점 찍기</span>
-                <span class="tag">0.1 µm 이내 일치</span>
-                <span class="tag">엣지 보정량</span>
-              </div>
-            </div>
-
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>엣지 스캔 4곳을 작업자가 커브 분석 프로그램에서 일일이 확대해 점을 찍고, 커브 파일 저장과 엑셀 기록 시트 기입·라인별 보정량 계산까지 수작업으로 반복해야 했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>면에서 10° 이상 꺾이는 구간의 양 끝 스캔 점을 자동 계산해 X·Y 값을 띄우고(작업 포커스 비방해, 규격 이탈 빨강 표시), 표제란 '적용' 뒤 같은 이름의 <code>.crv</code> 저장과 날짜·라인·근무 열 시트 기록까지 자동화했습니다. 두 라인 성적서를 불러오면 엣지 보정량과 예상값도 바로 산출합니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>실측 <strong>커브 328개 중 327개(99.7%)가 수동 점 지정값과 0.1 µm 이내로 일치</strong>했으며, 기록 시트 덮어쓰기 방지 알림으로 신뢰성을 확보했습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--2">
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/edge_scan.png" data-caption="02-1. 엣지 1~4 스캔 커브 — 10° 이상 꺾이는 구간 양 끝점을 자동 산출해 선분 표시">
-                  <img src="img/edge_scan_800.png" srcset="img/edge_scan_800.png 800w, img/edge_scan.png 2400w" sizes="(max-width: 760px) 100vw, 540px" alt="엣지 1~4 스캔 커브 위에 자동으로 고른 두 점과 그 사이 선분" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>자동 엣지 점 산출</strong> 328건 중 327건 0.1 µm 이내 일치</figcaption>
-              </figure>
-
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/edgefix.png" data-caption="02-2. 두 라인 엣지 수정 시트 — 성적서 불러오기만으로 치수별 보정량(멀게·짧게)과 수정 후 예상값 자동 산출">
-                  <img src="img/edgefix_800.png" srcset="img/edgefix_800.png 800w, img/edgefix.png 1906w" sizes="(max-width: 760px) 100vw, 540px" alt="엣지 수정 시트: 성적서 불러오기 단추, 라인별 SPEC·ACT 표, 판정 표" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>엣지 보정량 계산</strong> 두 라인 성적서 비교 및 예상값 제시</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/edge_value.png" data-caption="02-3. 비방해 엣지 값 창 — 포커스를 뺏지 않으며 10 미만·55 초과 값은 빨강 경고 표시">
-                  <img src="img/edge_value.png" alt="엣지 값 창: 엣지 1~4의 X·Y·기록할 값" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>실시간 값 창</strong> 포커스 유지 · 규격 이탈 경고</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/edge_sheet.png" data-caption="02-4. 엣지 기록 시트 자동 기입 — 날짜·라인 블록·근무 열을 찾아 4칸 입력, 기존 값 덮어쓰기 방지">
-                  <img src="img/edge_sheet.png" alt="엣지 기록 시트: 라인별 블록의 근무 열에 자동으로 들어간 네 칸" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>기록 시트 자동 기입</strong> '적용' 뒤에만 안전 기록</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <!-- 과제 03 -->
-          <article class="case-card" id="case-03">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">03</span>
-                <h3 class="case-card__title">도면 치수 1:1 짝짓기 · 3D 평면 편차 · NC 공구 추적</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">형상 · 조도</span>
-                <span class="tag">3D 점정보</span>
-                <span class="tag">NC 공구 매핑</span>
-              </div>
-            </div>
-
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>형상·조도 PDF 숫자가 도면의 어느 치수·공차인지, 평면도 NG가 어느 지점에서 튀었는지, 해당 치수를 깎은 NC 프로그램과 공구가 무엇인지 찾으려면 도면과 NC 파일을 일일이 뒤져야 했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>형상 PDF 측정값을 도면 섹션 치수와 1:1 매칭해 공차 출처와 OK/NG를 판정하고('도면에서 고르기'로 선택한 짝은 자동 기억), 조도는 공정·공구표로 단면 위치를 표시합니다. 평면 측정점은 3D 모델 위에 맞춘 평면 편차·데이텀 거리로 시각화하고, 각 치수를 가공한 NC 프로그램·황삭/정삭 공구를 3D 위에서 바로 조회합니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>불량·편차 발생 시 도면 위치, 공차 기준, 3D 변형 경향, 원인 가공 공구까지 한 화면에서 즉시 파악해 현장 조치 시간을 크게 줄였습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--3">
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/shape_pick.png" data-caption="03-1. 형상 '도면에서 고르기' — 미매칭 측정값을 도면 치수 클릭으로 지정하면 다음 측정부터 자동 기억">
-                  <img src="img/shape_pick_800.png" srcset="img/shape_pick_800.png 800w, img/shape_pick.png 1878w" sizes="(max-width: 760px) 100vw, 380px" alt="형상 보기의 도면에서 고르기 화면" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>형상 도면 고르기</strong> 클릭 지정 후 자동 학습</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/shape_pair.png" data-caption="03-2. 형상 짝 표 — 측정값마다 도면 치수, 공차 출처, 해당 도면 섹션을 나란히 표시">
-                  <img src="img/shape_pair_800.png" srcset="img/shape_pair_800.png 800w, img/shape_pair.png 2688w" sizes="(max-width: 760px) 100vw, 380px" alt="형상 짝 표와 측정 PDF, 도면 섹션" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>공차 출처 표시</strong> PDF · 도면 섹션 동시 대조</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/rz_optool.png" data-caption="03-3. 조도 검사 자리 표시 — 제목의 공정·공구 정보를 공정 공구표로 변환해 도면 단면에 자동 표시">
-                  <img src="img/rz_optool_800.png" srcset="img/rz_optool_800.png 800w, img/rz_optool.png 2688w" sizes="(max-width: 760px) 100vw, 380px" alt="조도 보기: 도면 단면 위 검사 자리 표시" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>조도 단면 위치</strong> 공정·공구 기반 자동 매핑</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/points_flat.png" data-caption="03-4. 3D 점정보(평면도) — 선택한 면의 22개 측정점을 3D 모델 위에 올리고 최적 맞춤(Best-fit) 평면 편차를 색으로 표시">
-                  <img src="img/points_flat_800.png" srcset="img/points_flat_800.png 800w, img/points_flat.png 2052w" sizes="(max-width: 760px) 100vw, 380px" alt="3D 점정보 평면도: 2B 면 22점의 최적 맞춤 평면 편차" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>3D 평면도 편차</strong> 최적 맞춤(Best-fit) 편차 색상 표시</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/points_coord.png" data-caption="03-5. 3D 점정보(좌표값) — 같은 22개 측정점의 데이텀 공칭면 기준 거리를 3D 모델 위에 시각화">
-                  <img src="img/points_coord_800.png" srcset="img/points_coord_800.png 800w, img/points_coord.png 2052w" sizes="(max-width: 760px) 100vw, 380px" alt="3D 점정보 좌표값: 같은 22점의 공칭면으로부터 거리" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>3D 데이텀 거리</strong> 공칭면 기준 변형 방향 확인</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/nc.png" data-caption="03-6. 3D NC 공구 추적 — 측정 지점을 누르면 해당 치수를 가공한 NC 프로그램과 황삭·정삭 공구를 즉시 표시">
-                  <img src="img/nc_800.png" srcset="img/nc_800.png 800w, img/nc.png 1810w" sizes="(max-width: 760px) 100vw, 380px" alt="3D 모델 위 측정 지점 카드: NC 프로그램과 황삭·정삭 공구" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>NC 공구 3D 추적</strong> 치수 이상 시 원인 가공 공구 즉시 확인</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <!-- 과제 04 -->
-          <article class="case-card" id="case-04">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">04</span>
-                <h3 class="case-card__title">측정실 접수 · 금형/핀 대조 · GOM 3D 자동 판정 · 소재 추이</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">QMS / TMS 연동</span>
-                <span class="tag">GOM 3D 핀 판정</span>
-                <span class="tag">소재 추이 · Cpk</span>
-              </div>
-            </div>
-
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>측정 의뢰서에 표시한 부위·금형 핀 교체 이력·실제 3D 스캔 결과 대조에 시간이 많이 걸리고, 소재 성적서 추이·Cpk 정리와 호기별 현재 금형·수리 이력 파악이 분산되어 있었습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>의뢰서 도면 색칠·글·측정 기록·금형 핀을 자동 대조(파랑 맞음/주황 핀 다름/빨강 기록 없음)하고, <strong>GOM 3D 스캔에서 핀 구멍 유무를 자동 판정</strong>해 대조 표에 표시합니다. 호기별 현재 금형·TMS 수리내역서/사진·실시간 금형 교체 알림을 연동했으며, 소재 성적서 자리 표시·핀 교환(라임색)·추이·Cpk 엑셀을 일괄 생성합니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>올해·작년 전체 측정 이력 조회 시간을 <strong>10초 → 0.1초</strong>로 단축하고, 소재 성적서 <strong>374곳 추이·Cpk 생성을 49초</strong>로 줄였으며, 타 동 문서 승인까지 확장했습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--3">
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/lab.png" data-caption="04-1. 측정실 접수 대조 화면 — 의뢰서 도면 번호를 판정 색으로 다시 칠하고, 기록·금형 핀·GOM 3D 판정 결과를 대조">
-                  <img src="img/lab_800.png" srcset="img/lab_800.png 800w, img/lab.png 2400w" sizes="(max-width: 760px) 100vw, 380px" alt="측정실 접수: 의뢰 목록과 의뢰서 도면 위 번호를 판정 색으로 다시 칠한 화면" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>의뢰서 · 핀 자동 대조</strong> 색칠·기록·GOM 3D 핀 판정 통합</figcaption>
-              </figure>
-
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/mold.png" data-caption="04-2. 주조 금형 교체 현황 — 동·호기별 장착 금형, 교체 시각, TMS 수리내역서 및 수리 사진 연동">
-                  <img src="img/mold_800.png" srcset="img/mold_800.png 800w, img/mold.png 2400w" sizes="(max-width: 760px) 100vw, 380px" alt="주조 금형 교체 화면: 동·호기별 금형, 걸린 시각, 마지막 수리" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>금형 교체 · TMS 수리</strong> 측정값 변화 원인 즉시 확인</figcaption>
-              </figure>
-
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/sojae.png" data-caption="04-3. 소재 추이 리포트 — 도면 위 측정 자리 표시, 핀 교환 표시, 자리별 추이 그래프와 Cpk를 엑셀 한 파일로 생성">
-                  <img src="img/sojae_800.png" srcset="img/sojae_800.png 800w, img/sojae.png 1360w" sizes="(max-width: 760px) 100vw, 380px" alt="소재 추이: 도면 위 측정 자리 표시와 자리별 추이 그래프" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>소재 추이 · Cpk</strong> 374곳 49초 자동 리포트</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <!-- 과제 05 -->
-          <article class="case-card" id="case-05">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">05</span>
-                <h3 class="case-card__title">다기종 측정기 실시간 가동률 · 주/야간 업무일지 자동화</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">실시간 가동 현황</span>
-                <span class="tag">12시간 가동률표</span>
-                <span class="tag">업무일지 자동화</span>
-              </div>
-            </div>
-
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>측정기 여러 대의 실제 가동 시간과 유휴 구간을 한눈에 파악하기 어렵고, 주간·야간 근무마다 측정 내역과 생산변경점 결과를 업무일지에 수기로 옮겨 적어야 했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>측정 프로그램의 시작·종료 이벤트를 실시간 수집해 대시보드에 호기별 가동률과 시간대별 막대를 표시합니다(식사 시간 제외, 10분 이내 간격 연속 가동 산정). 근무별 업무일지를 자동 생성하고, 생산변경점 항목에서 3차원·형상·조도 결과를 바로 열 수 있게 연결했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>근무 교대 시 업무일지 수기 작성 부담을 없애고, 호기별 병목 시간대와 품목별 측정 비중을 객관적 데이터로 즉시 파악할 수 있게 되었습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--3">
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/live.jpg" data-caption="05-1. 측정기 실시간 가동 현황 — 호기별 가동률 원그래프와 시간대별 측정 막대">
-                  <img src="img/live.jpg" alt="측정기 가동 현황: 측정기마다 가동률 원그래프와 시간대별 측정 막대" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>실시간 가동 대시보드</strong> 호기별 가동 상태 한눈에 파악</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/rate.png" data-caption="05-2. 근무 12시간 가동률표 — 품목별 색상, 식사 시간 제외·10분 이내 간격 연속 가동 기준 자동 집계">
-                  <img src="img/rate_800.png" srcset="img/rate_800.png 800w, img/rate.png 2400w" sizes="(max-width: 760px) 100vw, 380px" alt="가동률표: 측정기 다섯 대의 근무 측정 막대와 가동시간·가동률" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>12시간 가동률표</strong> 품목별 측정 분포·가동시간 산출</figcaption>
-              </figure>
-
-              <figure class="shot-card">
-                <button class="shot-btn" type="button" data-full="img/journal.jpg" data-caption="05-3. 주간·야간 업무일지 — 측정 이벤트 기반 자동 채움 및 생산변경점 결과 바로 열기">
-                  <img src="img/journal_800.jpg" srcset="img/journal_800.jpg 800w, img/journal.jpg 2560w" sizes="(max-width: 760px) 100vw, 380px" alt="측정실 업무일지 화면" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>자동 업무일지</strong> 변경점 3차원·형상·조도 바로 연결</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <!-- 과제 06 -->
-          <article class="case-card" id="case-06">
-            <div class="case-card__top">
-              <div>
-                <span class="case-card__id">06</span>
-                <h3 class="case-card__title">고객 출하 성적서 자동 채움 · 기종 간 형식 변환</h3>
-              </div>
-              <div class="case-card__meta">
-                <span class="tag">출하 성적서 125칸</span>
-                <span class="tag">PC-DMIS → NMP</span>
-                <span class="tag">다공장 확장</span>
-              </div>
-            </div>
-
-            <div class="psr-grid">
-              <div class="psr-item psr-item--problem">
-                <span class="psr-item__label">현장 문제</span>
-                <p>고객사 출하 성적서 양식에 시료 1~5 측정값을 수십~백여 칸씩 옮겨 적는 과정에서 오기입 위험이 컸고, 기종이 다른 측정기(PC-DMIS ↔ 뉴로메저) 간 성적서 형식 변환도 번거로웠습니다.</p>
-              </div>
-              <div class="psr-item psr-item--solution">
-                <span class="psr-item__label">해결 방식</span>
-                <p>측정 성적서 파일을 끌어다 놓으면 규격 줄에 맞춰 고객 양식 빈칸을 자동 채우고, 매칭이 애매한 항목은 덮어쓰지 않고 별도 '의심 목록'으로 분리해 사람이 최종 확인하도록 설계했습니다. PC-DMIS 엑셀 성적서를 뉴로메저 NMP 형식으로 변환하는 도구도 함께 구축했습니다.</p>
-              </div>
-              <div class="psr-item psr-item--effect">
-                <span class="psr-item__label">현장 효과</span>
-                <p>단일 양식 <strong>125칸을 자동 매칭·입력</strong>하고 애매한 항목은 의심 목록으로 분리 검수할 수 있으며, 기종 간 데이터 호환성과 타 동·타 공장 확장 기반을 마련했습니다.</p>
-              </div>
-            </div>
-
-            <div class="gallery gallery--2">
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/fill.png" data-caption="06-1. 고객 출하 성적서 자동 채움 — 규격 줄마다 시료 1~5 칸(125칸)을 자동 입력하고 애매한 줄은 의심 목록으로 분리">
-                  <img src="img/fill_800.png" srcset="img/fill_800.png 800w, img/fill.png 1070w" sizes="(max-width: 760px) 100vw, 540px" alt="자동으로 채운 고객 성적서: 규격 줄마다 시료 1~5 칸에 들어간 값" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>출하 성적서 자동 채움</strong> 125칸 자동 기입 · 의심 줄 분리 검수</figcaption>
-              </figure>
-
-              <figure class="shot-card shot-card--tall">
-                <button class="shot-btn" type="button" data-full="img/nmp.png" data-caption="06-2. NMP 형식 변환 창 — PC-DMIS 엑셀 성적서를 뉴로메저 NMP로 변환하고 미변환 항목을 의심 수로 안내">
-                  <img src="img/nmp_800.png" srcset="img/nmp_800.png 800w, img/nmp.png 1438w" sizes="(max-width: 760px) 100vw, 540px" alt="NMP 변환 창: 성적서 세 개를 변환한 결과와 의심 수" loading="lazy">
-                  <span class="shot-zoom-badge">확대</span>
-                </button>
-                <figcaption><strong>기종 간 형식 변환</strong> PC-DMIS 엑셀 → 뉴로메저 NMP</figcaption>
-              </figure>
-            </div>
-          </article>
+          <div class="summary-box">
+            <h3>구축 타임라인 (2026.10 ~ 2026.12)</h3>
+            <ul class="clean-list">
+              <li><strong>2026-10 하순</strong> — 다기종 CMM 자동 수집(Parquet), 표제란 원클릭 저장, 원본 보호, 제목 검사, 가동률·업무일지</li>
+              <li><strong>2026-11 상순</strong> — 형상·조도 도면 치수 1:1 짝짓기, 3D 평면 편차, 엣지 커브 자동 측정·기록 시트</li>
+              <li><strong>2026-11 하순</strong> — NC 공구 3D 추적, 엣지 보정량, PC-DMIS→NMP 변환, 출하 성적서 자동 채움, 타 동·타 공장 확장</li>
+              <li><strong>2026-12 상·중순</strong> — 측정실 접수(이력 0.1초), GOM 3D 핀 구멍 자동 판정, TMS 수리 사진, 소재 추이(374곳 49초)</li>
+            </ul>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- 4. 현장 보조 도구 4종 -->
-    <section class="section section--alt" id="tools" aria-labelledby="tools-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Operational Utilities</p>
-          <h2 class="section-title" id="tools-title">현장 반복 업무를 덜어 준 상주 보조 도구 4종</h2>
-        </div>
-
-        <div class="tools-grid">
-          <article class="tool-card">
-            <h3>다시 켜기 (자동 복구)</h3>
-            <p>측정 PC 상주 도구가 멈추거나 종료되면 상태를 감지해 스스로 다시 기동합니다.</p>
-            <span class="tool-card__date">2026-11-18 ~ 11-19</span>
-          </article>
-          <article class="tool-card">
-            <h3>GOM 서버 복사</h3>
-            <p>3D 스캐너(GOM) 측정 결과를 정해진 규칙에 따라 서버 폴더로 자동 이관합니다.</p>
-            <span class="tool-card__date">2026-11-13 ~ 11-14</span>
-          </article>
-          <article class="tool-card">
-            <h3>변경점 모음</h3>
-            <p>생산변경점 관련 성적서만 자동 선별해 전용 폴더에 모아 관리합니다.</p>
-            <span class="tool-card__date">2026-10-30 ~ 12-01</span>
-          </article>
-          <article class="tool-card">
-            <h3>변경점대장 채우기</h3>
-            <p>변경점대장 시트의 측정 결과 칸을 성적서 데이터로 자동 채워 넣습니다.</p>
-            <span class="tool-card__date">2026-12-04</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. 구축 타임라인 -->
-    <section class="section" id="timeline" aria-labelledby="timeline-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Build Timeline</p>
-          <h2 class="section-title" id="timeline-title">현장 구축 및 고도화 이력 (2026.10 ~ 2026.12)</h2>
-        </div>
-
-        <ol class="timeline">
-          <li><time datetime="2026-10">2026-10 하순</time>다기종 CMM 성적서 자동 수집(Parquet DB) · 표제란 원클릭 저장 · 원본 보호(<code>.PRG</code>/<code>.dmi</code>) · 제목 실수 검사 · 가동률 · 업무일지 구축</li>
-          <li><time datetime="2026-11">2026-11 상순</time>형상·조도 도면 치수 1:1 짝짓기('도면에서 고르기') · 3D 점정보(평면도/좌표값) · 엣지 커브 자동 측정·기록 시트 구축</li>
-          <li><time datetime="2026-11">2026-11 하순</time>NC 공구 3D 추적 · 두 라인 엣지 보정량 · PC-DMIS→NMP 변환 · 고객 출하 성적서 자동 채움 · 타 동(7대) 및 타 공장(9대) 확장</li>
-          <li><time datetime="2026-12">2026-12 상·중순</time>측정실 접수(의뢰서 색칠·핀 대조 · <strong>이력 10초→0.1초</strong>) · <strong>GOM 3D 핀 구멍 자동 판정</strong> · 주조 금형/TMS 수리 사진 연동 · 소재 추이(374곳 49초) · 타 동 승인 확장</li>
-        </ol>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <div><strong>3차원측정 · 공정검사 · 품질 데이터 자동화 포트폴리오</strong></div>
-      <div>보안을 위해 모든 화면의 회사명·품번·고객사·LOT·실측값은 가림 처리했습니다.</div>
+      <span>3차원측정 · 공정검사 · 자동차 품질관리 포트폴리오</span>
+      <span>모든 예시 화면은 보안을 위해 가상 데이터로 재구성했습니다.</span>
     </div>
   </footer>
 
-  <!-- 스크린샷 원본 확대 라이트박스 -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbCaption" hidden>
-    <div class="lightbox__dialog">
-      <div class="lightbox__bar">
-        <p class="lightbox__caption" id="lbCaption"></p>
-        <div class="lightbox__controls">
-          <span class="lightbox__count" id="lbCount"></span>
-          <button class="lightbox__btn" type="button" id="lbZoom" aria-pressed="false" aria-label="원본 크기 전환">원본 크기</button>
-          <button class="lightbox__btn" type="button" id="lbPrev" aria-label="이전 화면">이전</button>
-          <button class="lightbox__btn" type="button" id="lbNext" aria-label="다음 화면">다음</button>
-          <button class="lightbox__btn" type="button" id="lbClose" aria-label="닫기">닫기 (ESC)</button>
+  <!-- 과제 상세 모달 -->
+  <div class="modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__dialog">
+      <div class="modal__head">
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <div class="modal__actions">
+          <button class="modal__btn" type="button" id="modalZoom" aria-pressed="false">확대</button>
+          <button class="modal__btn" type="button" id="modalPrev" aria-label="이전 과제">이전</button>
+          <button class="modal__btn" type="button" id="modalNext" aria-label="다음 과제">다음</button>
+          <button class="modal__btn" type="button" id="modalClose" aria-label="닫기">닫기</button>
         </div>
       </div>
-      <div class="lightbox__stage" id="lbStage">
-        <img id="lbImg" alt="">
+      <div class="modal__body">
+        <div class="modal__stage" id="modalStage">
+          <img id="modalImg" alt="">
+        </div>
+        <div class="modal__details">
+          <div class="detail-item">
+            <span class="detail-item__label">현장 문제</span>
+            <p id="modalProblem"></p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-item__label">해결 방식</span>
+            <p id="modalSolution"></p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-item__label">현장 효과</span>
+            <p id="modalEffect"></p>
+          </div>
+        </div>
       </div>
     </div>
   </div>

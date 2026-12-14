@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="Pretendard, 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <filter id="sh1" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg1)"/>
+
+  <!-- 좌측: 표제란 자동 저장 창 -->
+  <g filter="url(#sh1)">
+    <rect x="48" y="48" width="540" height="654" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M48 64a16 16 0 0 1 16-16h508a16 16 0 0 1 16 16v38H48V64z" fill="#0f2942"/>
+    <circle cx="78" cy="75" r="6" fill="#ef4444"/><circle cx="98" cy="75" r="6" fill="#f59e0b"/><circle cx="118" cy="75" r="6" fill="#10b981"/>
+    <text x="142" y="81" fill="#ffffff" font-size="16" font-weight="700">측정실 자동 저장 표제란</text>
+    <rect x="448" y="61" width="118" height="28" rx="14" fill="#1e3a5f"/>
+    <text x="507" y="80" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="700">원본 보호 ON</text>
+  </g>
+
+  <!-- 입력 폼 -->
+  <g font-size="14" fill="#475569">
+    <text x="80" y="142" font-weight="700">품목</text>
+    <rect x="160" y="118" width="390" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="176" y="142" fill="#0f172a" font-weight="600">부품 A (가공 · 일상측정)</text>
+
+    <text x="80" y="196" font-weight="700">라인 / LOT</text>
+    <rect x="160" y="172" width="185" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="176" y="196" fill="#0f172a" font-weight="600">1라인</text>
+    <rect x="365" y="172" width="185" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="381" y="196" fill="#0f172a" font-weight="600">LOT-A01</text>
+
+    <text x="80" y="250" font-weight="700">측정일 / 근무</text>
+    <rect x="160" y="226" width="185" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="176" y="250" fill="#0f172a" font-weight="600">2026-12-15</text>
+    <rect x="365" y="226" width="185" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="381" y="250" fill="#0f172a" font-weight="600">주간 1차</text>
+
+    <text x="80" y="304" font-weight="700">자동 파일명</text>
+    <rect x="160" y="280" width="390" height="38" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="176" y="304" fill="#1d4ed8" font-weight="700" font-family="Consolas, monospace">부품A_1라인_A01_261215_OK</text>
+  </g>
+
+  <!-- 적용 버튼 + 진행 상태 -->
+  <rect x="80" y="346" width="470" height="52" rx="10" fill="#1d4ed8"/>
+  <text x="315" y="378" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800">적용 (검사 · 저장 일괄 실행)</text>
+
+  <!-- 순차 처리 체크리스트 -->
+  <g>
+    <rect x="80" y="422" width="470" height="248" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <text x="104" y="454" fill="#047857" font-size="16" font-weight="800">✓ 원클릭 저장 완료 (입력 잠금 해제)</text>
+    <g font-size="14.5" fill="#1e293b">
+      <text x="104" y="492">1. 제목 규칙·통계 검사 통과 (오타 0건)</text>
+      <text x="104" y="524">2. 측정 프로그램(.PRG) 저장 및 원본 읽기전용 유지</text>
+      <text x="104" y="556">3. 엑셀 성적서(.xlsx) · PDF 자동 저장 완료</text>
+      <text x="104" y="588">4. 뉴로메저(.dmi) 변경 감지 시 원본 자동 복원</text>
+      <text x="104" y="620">5. 수동 저장 파일 별도 격리 폴더로 자동 이동</text>
+    </g>
+    <text x="104" y="652" fill="#047857" font-size="12.5" font-weight="700">소요 시간: 2.4초 · PC-DMIS / 뉴로메저 동일 방식</text>
+  </g>
+
+  <!-- 우측: 제목 실수 검출 표 -->
+  <g filter="url(#sh1)">
+    <rect x="620" y="48" width="532" height="654" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M620 64a16 16 0 0 1 16-16h500a16 16 0 0 1 16 16v38H620V64z" fill="#1e293b"/>
+    <text x="648" y="81" fill="#ffffff" font-size="16" font-weight="700">업무일지 — 제목 실수 자동 검출</text>
+  </g>
+
+  <!-- 표 헤더 -->
+  <rect x="648" y="124" width="476" height="38" rx="6" fill="#f1f5f9"/>
+  <g font-size="13" font-weight="700" fill="#475569">
+    <text x="664" y="148">호기</text>
+    <text x="724" y="148">검출 항목</text>
+    <text x="874" y="148">오류 내용</text>
+    <text x="1040" y="148">처리</text>
+  </g>
+
+  <!-- 행 1 (오류) -->
+  <rect x="648" y="172" width="476" height="72" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="664" y="204" fill="#0f172a" font-size="14" font-weight="700">#2</text>
+  <text x="724" y="200" fill="#0f172a" font-size="13.5" font-weight="700">부품 A · 1라인</text>
+  <text x="724" y="222" fill="#64748b" font-size="12">261214 → 날짜 오타</text>
+  <rect x="870" y="188" width="118" height="26" rx="13" fill="#fee2e2"/>
+  <text x="929" y="206" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="700">날짜 불일치</text>
+  <rect x="1028" y="190" width="80" height="32" rx="6" fill="#1d4ed8"/>
+  <text x="1068" y="211" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">고침</text>
+
+  <!-- 행 2 (오류) -->
+  <rect x="648" y="256" width="476" height="72" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="664" y="288" fill="#0f172a" font-size="14" font-weight="700">#4</text>
+  <text x="724" y="284" fill="#0f172a" font-size="13.5" font-weight="700">부품 B · 3라인</text>
+  <text x="724" y="306" fill="#64748b" font-size="12">LOT 형식 누락</text>
+  <rect x="870" y="272" width="118" height="26" rx="13" fill="#fef3c7"/>
+  <text x="929" y="290" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">LOT 확인</text>
+  <rect x="1028" y="274" width="80" height="32" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="1068" y="295" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">맞음</text>
+
+  <!-- 행 3 (정상) -->
+  <rect x="648" y="340" width="476" height="64" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="664" y="376" fill="#0f172a" font-size="14" font-weight="700">#1</text>
+  <text x="724" y="376" fill="#0f172a" font-size="13.5">부품 C · 2라인 · LOT-C12</text>
+  <rect x="970" y="358" width="138" height="28" rx="14" fill="#dcfce7"/>
+  <text x="1039" y="377" text-anchor="middle" fill="#047857" font-size="12.5" font-weight="700">정상 통과</text>
+
+  <!-- 하단 원본 보호 요약 박스 -->
+  <rect x="648" y="434" width="476" height="236" rx="12" fill="#0f2942"/>
+  <text x="676" y="472" fill="#93c5fd" font-size="13" font-weight="700">ORIGINAL PROGRAM PROTECTION</text>
+  <text x="676" y="506" fill="#ffffff" font-size="20" font-weight="800">측정 프로그램 원본 훼손 0건</text>
+  <line x1="676" y1="526" x2="1096" y2="526" stroke="#334155" stroke-width="1"/>
+  <g fill="#cbd5e1" font-size="14">
+    <text x="676" y="560">• PC-DMIS (.PRG): 1분 주기 읽기전용 속성 자동 검증</text>
+    <text x="676" y="592">• 뉴로메저 (.dmi): 측정 종료 시 해시 비교 → 변경 시 복원</text>
+    <text x="676" y="624">• 변경 diff 로그 30일 보관 및 수동 저장 자동 격리</text>
+  </g>
+</svg>

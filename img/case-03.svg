@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="Pretendard, 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <filter id="sh3" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg3)"/>
+
+  <!-- 좌측: 형상·조도 도면 치수 1:1 짝짓기 -->
+  <g filter="url(#sh3)">
+    <rect x="48" y="44" width="540" height="662" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M48 60a16 16 0 0 1 16-16h508a16 16 0 0 1 16 16v38H48V60z" fill="#0f2942"/>
+    <text x="76" y="77" fill="#ffffff" font-size="16" font-weight="700">형상 · 조도 도면 치수 1:1 짝짓기</text>
+  </g>
+
+  <!-- 도면 단면 스케치 -->
+  <rect x="76" y="120" width="484" height="240" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+  <text x="94" y="146" fill="#64748b" font-size="12" font-weight="700">도면 섹션 A-A (공차 출처 자동 표시)</text>
+  <!-- 부품 단면 도형 -->
+  <path d="M 150 310 L 150 205 L 245 205 L 245 242 L 385 242 L 385 205 L 480 205 L 480 310 Z" fill="#e2e8f0" stroke="#0f2942" stroke-width="2.5"/>
+  <!-- 치수선 -->
+  <line x1="245" y1="182" x2="385" y2="182" stroke="#1d4ed8" stroke-width="1.8"/>
+  <line x1="245" y1="172" x2="245" y2="205" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="385" y1="172" x2="385" y2="205" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="260" y="160" width="110" height="24" rx="12" fill="#1d4ed8"/>
+  <text x="315" y="177" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Ø24.00 ±0.015</text>
+  <!-- 조도 마크 -->
+  <circle cx="432" cy="205" r="7" fill="#047857"/>
+  <rect x="444" y="168" width="94" height="26" rx="13" fill="#047857"/>
+  <text x="491" y="186" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Ra 1.6 (OP20)</text>
+
+  <!-- 1:1 짝짓기 판정 표 -->
+  <g font-size="13">
+    <rect x="76" y="384" width="484" height="36" rx="6" fill="#f1f5f9"/>
+    <text x="92" y="407" fill="#475569" font-weight="700">도면 치수</text>
+    <text x="230" y="407" fill="#475569" font-weight="700">측정값</text>
+    <text x="330" y="407" fill="#475569" font-weight="700">공차 출처</text>
+    <text x="492" y="407" fill="#475569" font-weight="700">판정</text>
+
+    <rect x="76" y="428" width="484" height="50" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="92" y="458" fill="#0f172a" font-weight="700">Ø24.00 ±0.015</text>
+    <text x="230" y="458" fill="#0f172a" font-family="Consolas, monospace">24.004</text>
+    <text x="330" y="458" fill="#475569">섹션 A-A #12</text>
+    <rect x="480" y="440" width="60" height="26" rx="13" fill="#dcfce7"/>
+    <text x="510" y="458" text-anchor="middle" fill="#047857" font-weight="800">OK</text>
+
+    <rect x="76" y="488" width="484" height="50" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="92" y="518" fill="#0f172a" font-weight="700">Ra 1.6 이하</text>
+    <text x="230" y="518" fill="#0f172a" font-family="Consolas, monospace">0.84 µm</text>
+    <text x="330" y="518" fill="#475569">OP20 · 공구 T08</text>
+    <rect x="480" y="500" width="60" height="26" rx="13" fill="#dcfce7"/>
+    <text x="510" y="518" text-anchor="middle" fill="#047857" font-weight="800">OK</text>
+
+    <rect x="76" y="548" width="484" height="50" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="92" y="578" fill="#1d4ed8" font-weight="700">R 2.50 ±0.10</text>
+    <text x="230" y="578" fill="#0f172a" font-family="Consolas, monospace">2.482</text>
+    <text x="330" y="578" fill="#1d4ed8" font-weight="600">도면 클릭 학습됨</text>
+    <rect x="480" y="560" width="60" height="26" rx="13" fill="#dcfce7"/>
+    <text x="510" y="578" text-anchor="middle" fill="#047857" font-weight="800">OK</text>
+  </g>
+  <text x="76" y="636" fill="#475569" font-size="13">• 미매칭 항목은 도면 위 치수 클릭 한 번으로 지정 → 다음 측정부터 자동 기억</text>
+  <text x="76" y="662" fill="#475569" font-size="13">• 조도 측정값은 공정·공구표 기반으로 단면 위치 자동 표시</text>
+
+  <!-- 우측: 3D 점정보 편차 + NC 공구 추적 -->
+  <g filter="url(#sh3)">
+    <rect x="614" y="44" width="538" height="662" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M614 60a16 16 0 0 1 16-16h506a16 16 0 0 1 16 16v38H614V60z" fill="#1e293b"/>
+    <text x="642" y="77" fill="#ffffff" font-size="16" font-weight="700">3D 평면 편차 (Best-fit) · NC 공구 추적</text>
+  </g>
+
+  <!-- 3D 모델 뷰포트 -->
+  <rect x="642" y="120" width="482" height="334" rx="12" fill="#0f172a"/>
+  <text x="664" y="148" fill="#94a3b8" font-size="12" font-weight="700">3D 평면도 편차 · 22개 측정점 컬러맵</text>
+
+  <!-- 등각투영 3D 평면 와이어프레임 -->
+  <polygon points="880,185 1045,255 880,335 715,265" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <polygon points="715,265 880,335 880,375 715,305" fill="#0f2942" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="1045,255 880,335 880,375 1045,295" fill="#172554" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- 측정점 편차 도트 -->
+  <circle cx="880" cy="210" r="7" fill="#22c55e"/><circle cx="825" cy="233" r="7" fill="#22c55e"/>
+  <circle cx="935" cy="233" r="7" fill="#38bdf8"/><circle cx="770" cy="258" r="7" fill="#38bdf8"/>
+  <circle cx="880" cy="260" r="7" fill="#22c55e"/><circle cx="988" cy="260" r="8" fill="#f59e0b"/>
+  <circle cx="825" cy="285" r="7" fill="#22c55e"/><circle cx="935" cy="285" r="9" fill="#ef4444" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="880" cy="310" r="7" fill="#38bdf8"/>
+
+  <!-- 선택 지점 → NC 공구 팝업 연결 -->
+  <line x1="944" y1="285" x2="988" y2="352" stroke="#f87171" stroke-width="2"/>
+  <rect x="664" y="388" width="438" height="48" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="682" y="417" fill="#e2e8f0" font-size="13" font-weight="700">편차 범례</text>
+  <circle cx="772" cy="412" r="6" fill="#38bdf8"/><text x="784" y="417" fill="#cbd5e1" font-size="12">-0.010</text>
+  <circle cx="852" cy="412" r="6" fill="#22c55e"/><text x="864" y="417" fill="#cbd5e1" font-size="12">0.000 (양호)</text>
+  <circle cx="964" cy="412" r="6" fill="#ef4444"/><text x="976" y="417" fill="#fca5a5" font-size="12" font-weight="700">+0.019 (주의)</text>
+
+  <!-- 하단 NC 공구 추적 카드 -->
+  <rect x="642" y="476" width="482" height="202" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="666" y="510" fill="#1d4ed8" font-size="13" font-weight="800">선택 지점 원인 가공 공구 자동 추적</text>
+  <text x="666" y="544" fill="#0f172a" font-size="19" font-weight="800">NC 프로그램 O0010 · 평면 가공 구간</text>
+  <g font-size="14" fill="#334155">
+    <rect x="666" y="566" width="210" height="44" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="682" y="593" font-weight="700">황삭 공구: T04 · T07</text>
+    <rect x="892" y="566" width="210" height="44" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="908" y="593" fill="#1d4ed8" font-weight="800">정삭 공구: T12</text>
+  </g>
+  <text x="666" y="646" fill="#475569" font-size="13">• 도면·NC 코드를 뒤지지 않고 치수 이상 시 확인할 가공 공구 즉시 파악</text>
+</svg>
